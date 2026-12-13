@@ -56,7 +56,7 @@ Temuan penting:
 
 ## Dataset
 
-- **Sumber:** [Google Trends](https://trends.google.com/trends/explore?date=2022-01-01%202025-12-31&geo=ID&q=Shopee,Tokopedia,belanja%20online), diunduh pada **[tanggal unduh]**.
+- **Sumber:** [Google Trends](https://trends.google.com/trends/explore?date=2022-01-01%202025-12-31&geo=ID&q=Shopee,Tokopedia,belanja%20online), diunduh pada **9 Desember 2026**.
 - **Berkas:** `shopee_trends_mingguan.csv` berisi dua kolom: `tanggal` (hari Minggu awal pekan) dan `shopee` (indeks 0 sampai 100).
 - **Catatan penting:**
   - Nilai adalah **indeks relatif** (proporsi pencarian terhadap total pencarian pada wilayah dan periode yang sama, diskalakan 0 sampai 100), **bukan jumlah pencarian absolut** (Google, n.d.).
